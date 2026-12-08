@@ -1,8 +1,8 @@
 import shapley_decomposition as sd
 
 SCENARIOS = [
-    "SSP1_L", "SSP1_M", "SSP1_M_CP", "SSP1_ML", "SSP1_VLHO", "SSP1_VLLO",
-    "SSP2_L", "SSP2_M", "SSP2_M_CP", "SSP2_ML", "SSP2_VLHO", "SSP2_VLLO",
+    "SSP1_L", "SSP1_M_CP", "SSP1_ML", "SSP1_VLHO", "SSP1_VLLO",
+    "SSP2_L", "SSP2_M_CP", "SSP2_ML", "SSP2_VLHO", "SSP2_VLLO",
     "SSP3_H", "SSP3_M_CP",
     "SSP5_H", "SSP5_HL",
 ]
