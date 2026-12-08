@@ -862,6 +862,9 @@ def GenerateERFAll(sets, base, tempe, scen, erf, year, gammas, adaptation, count
     
     # Impose weak monotonicity to the left and the right of the erf
     erf = MonotonicityERF(sets.T, erf, tmin)
+    
+    # Save erf as numpy arrays for later use
+    # np.save(f"{sets.wdir}/output/ScenarioMIP7/ERFs/erf_SSP5_H_2050.npy", erf)
 
     return erf, tmin
 
